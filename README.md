@@ -8,32 +8,28 @@ A clean, modern, fully admin-editable graphic designer portfolio.
   Project Structure
 
 ```
-rann/
+rannieportfolio/              ← ROOT
 ├── manage.py
 ├── requirements.txt
-├── rannieportfolio/               ← Django project config
+├── media/
+├── myportfolio/              ← app
+│   ├── migrations/
+│   ├── static/
+│   │   └── portfolio/
+│   │       ├── css/
+│   │       └── js/
+│   ├── templates/
 │   ├── __init__.py
-│   ├── settings.py
-│   ├── urls.py
-│   ├── asgi.py
-│   └── wsgi.py
-└── myportfolio/                   ← Main app
-    ├── migrations/
-    ├── static/
-    │   └── portfolio/
-    │       ├── css/
-    │       │   └── style.css
-    │       └── js/
-    │           └── main.js
-    ├── templates/
-    │   ├── base.html
-    │   └── home.html
+│   ├── admin.py
+│   ├── apps.py
+│   ├── models.py
+│   └── views.py
+└── rannieportfolio/          ← Django project config
     ├── __init__.py
-    ├── admin.py
-    ├── apps.py
-    ├── models.py
-    ├── tests.py
-    └── views.py
+    ├── settings.py
+    ├── urls.py
+    ├── wsgi.py
+    └── asgi.py
 ```
 
 ---
